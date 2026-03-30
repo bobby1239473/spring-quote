@@ -1,5 +1,5 @@
 body {
-  background: linear-gradient(135deg, #FF9A56, #FF6D00, #8B4000);
+  background: linear-gradient(to top, #001ba2, #03d1ff, #00ff00);
   font-family: 'Playfair Display', serif;
 
   text-align: center;
@@ -29,4 +29,6 @@ img {
   border: 3px solid white;
   margin-top: 10px;
   transform: scale(1.05);
+  width: 700px;
+  height: 350px;
 }
